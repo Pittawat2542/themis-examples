@@ -1,0 +1,10 @@
+[project]
+name = "examples"
+version = "0.1.0"
+description = "CLI benchmark runner for local model evaluation with Themis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cyclopts>=4.10.1",
+    "themis-eval[datasets,openai]>=4.0.2",
+]
